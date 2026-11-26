@@ -304,8 +304,10 @@ PRODUCT_PACKAGES += \
     android.hardware.wifi-service \
     wpa_supplicant \
     hostapd \
-    libwifi-hal-wrapper:64 \
     wlan_assistant
+
+PRODUCT_PACKAGES += \
+    wpa_supplicant.conf
 
 # Wifi configs
 PRODUCT_COPY_FILES += \
@@ -427,6 +429,7 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/lineage/interfaces/power-libperfmgr \
     hardware/mediatek \
     hardware/mediatek/libmtkperf_client \
+    hardware/mediatek/wlan/wifi_hal \
     hardware/mediatek/libion_mtk \
     hardware/xiaomi \
     hardware/google/interfaces \
