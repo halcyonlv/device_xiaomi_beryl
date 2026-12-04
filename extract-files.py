@@ -247,7 +247,7 @@ blob_fixups: blob_fixups_user_type = {
     'system_ext/lib64/libsink-mtk.so': blob_fixup()
         .add_needed('libaudioclient_shim.so'),
     'vendor/lib64/mt6855/libcam.halsensor.so': blob_fixup()
-        .sig_replace('f4 13 00 b9 4d fa 00 94 94 02 80 52 a0 43 01 d1', 'f4 13 00 b9 4d fa 00 94 94 07 80 52 a0 43 01 d1'),
+        .sig_replace('f4 13 00 b9 f5 f4 00 94 94 02 80 52 a0 43 01 d1', 'f4 13 00 b9 f5 f4 00 94 94 07 80 52 a0 43 01 d1'),
     'vendor/lib64/mt6855/libmtkcam.logicalmodule.so': blob_fixup()
         .sig_replace('f4 13 00 b9 65 97 02 94 94 02 80 52 a0 43 01 d1', 'f4 13 00 b9 65 97 02 94 94 07 80 52 a0 43 01 d1'),
     'vendor/lib64/mt6855/libmtkcam_metastore.so': blob_fixup()
