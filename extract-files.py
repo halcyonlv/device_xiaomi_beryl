@@ -274,6 +274,8 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/mt6855/libcam.hal3a.v3.ae.so': blob_fixup()
         .sig_replace('28 03 40 b9 1f 01 1b 6b a3 07 00 54 3b 03 00 b9 3b 00 00 14', '28 03 40 b9 1f 01 1b 6b a3 07 00 54 1f 20 03 d5 3b 00 00 14')
         .sig_replace('7f 02 08 6b 2b 0a 00 54', '7f 02 08 6b 1f 20 03 d5'),
+    'vendor/bin/hw/vendor.xiaomi.hw.touchfeature-service': blob_fixup()
+        .replace_needed('vendor.xiaomi.hw.touchfeature-V1-ndk.so', 'vendor.xiaomi.hw.touchfeature-V1-ndk_prebuilt.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(

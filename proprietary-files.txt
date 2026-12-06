@@ -2879,6 +2879,7 @@ vendor/etc/thermal/thermal_policy_08.conf
 
 # Touch
 vendor/bin/hw/vendor.xiaomi.hw.touchfeature-service
+vendor/lib64/vendor.xiaomi.hw.touchfeature-V1-ndk.so:vendor/lib64/vendor.xiaomi.hw.touchfeature-V1-ndk_prebuilt.so;FIX_SONAME
 vendor/etc/init/vendor.xiaomi.hw.touchfeature-service.rc
 vendor/etc/vintf/manifest/vendor.xiaomi.hw.touchfeature-service.xml
 
