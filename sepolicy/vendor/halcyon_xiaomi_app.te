@@ -1,0 +1,12 @@
+allow halcyon_xiaomi_app hal_touchfeature_xiaomi_service:service_manager find;
+binder_call(halcyon_xiaomi_app, hal_touchfeature_xiaomi_default)
+
+allow halcyon_xiaomi_app vendor_displayfeature_sysfs:dir search;
+allow halcyon_xiaomi_app vendor_displayfeature_sysfs:file rw_file_perms;
+
+allow halcyon_xiaomi_app sysfs_therm:dir search;
+allow halcyon_xiaomi_app sysfs_therm:file rw_file_perms;
+
+allow halcyon_xiaomi_app sysfs_batteryinfo:dir search;
+allow halcyon_xiaomi_app sysfs_power_supply:dir search;
+allow halcyon_xiaomi_app sysfs_power_supply:file rw_file_perms;
