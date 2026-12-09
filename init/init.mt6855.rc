@@ -778,6 +778,10 @@ on early-boot
 on boot
     write /proc/bootprof "INIT:boot"
 
+    # Charging Control
+    chown system system /sys/class/power_supply/battery/input_suspend
+    chmod 0664 /sys/class/power_supply/battery/input_suspend
+
     chmod 0660 /sys/power/autosleep
 
     chown system system /sys/devices/system/cpu/cpufreq/hotplug/cpu_num_base
