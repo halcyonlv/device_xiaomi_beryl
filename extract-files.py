@@ -276,6 +276,27 @@ blob_fixups: blob_fixups_user_type = {
         .sig_replace('7f 02 08 6b 2b 0a 00 54', '7f 02 08 6b 1f 20 03 d5'),
     'vendor/bin/hw/vendor.xiaomi.hw.touchfeature-service': blob_fixup()
         .replace_needed('vendor.xiaomi.hw.touchfeature-V1-ndk.so', 'vendor.xiaomi.hw.touchfeature-V1-ndk_prebuilt.so'),
+    (
+        'vendor/lib64/hw/displayfeature.default.so',
+        'vendor/lib64/libadaptivehdr.so',
+        'vendor/lib64/libcolortempmode.so',
+        'vendor/lib64/libdisplayfeatureservice.so',
+        'vendor/lib64/libdither.so',
+        'vendor/lib64/libeyecare.so',
+        'vendor/lib64/libflatmode.so',
+        'vendor/lib64/libhistprocess.so',
+        'vendor/lib64/libmiBrightness.so',
+        'vendor/lib64/libmiSensorCtrl.so',
+        'vendor/lib64/libmiXmlParser.so',
+        'vendor/lib64/libmi_dspp.so',
+        'vendor/lib64/libpaperMode.so',
+        'vendor/lib64/librhytheyecare.so',
+        'vendor/lib64/libsdr2hdr.so',
+        'vendor/lib64/libsre.so',
+        'vendor/lib64/libtruetone.so',
+        'vendor/lib64/libvideomode.so',
+    ): blob_fixup()
+        .remove_needed('libhidltransport.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
