@@ -401,7 +401,9 @@ PRODUCT_PACKAGES += \
     WifiResOverlayBeryl \
     NfcOverlayBeryl \
     DeviceAsWebcamOverlayBeryl \
-    DolbyOverlayBeryl
+    DolbyOverlayBeryl \
+    XiaomiSettings \
+    XiaomiSettingsOverlayBeryl
 
 PRODUCT_PACKAGES += \
     ApertureOverlay
