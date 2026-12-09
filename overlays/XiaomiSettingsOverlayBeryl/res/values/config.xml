@@ -16,6 +16,9 @@
     <string name="config_hbm_enable_value" translatable="false">1 1</string>
     <string name="config_hbm_disable_value" translatable="false">1 0</string>
 
+    <!-- Display Color Service -->
+    <bool name="config_support_color_service">true</bool>
+
     <!-- Touch Sampling Rate -->
     <bool name="config_support_touch_sampling">true</bool>
     <string name="config_touch_sampling_backend" translatable="false">hal</string>

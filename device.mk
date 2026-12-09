@@ -148,6 +148,12 @@ PRODUCT_PACKAGES += \
     com.android.hardware.boot \
     android.hardware.boot-service.default_recovery
 
+# Display
+PRODUCT_PACKAGES += \
+    vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk \
+    android.frameworks.sensorservice@1.0.vendor \
+    android.hidl.allocator@1.0.vendor
+
 # DRM (Clearkey)
 PRODUCT_PACKAGES += \
     android.hardware.drm-service.clearkey
