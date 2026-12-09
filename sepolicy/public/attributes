@@ -5,3 +5,7 @@ attribute hal_dms_server;
 attribute hal_touchfeature_xiaomi;
 attribute hal_touchfeature_xiaomi_client;
 attribute hal_touchfeature_xiaomi_server;
+
+attribute hal_displayfeature_xiaomi;
+attribute hal_displayfeature_xiaomi_client;
+attribute hal_displayfeature_xiaomi_server;

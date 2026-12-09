@@ -31,6 +31,19 @@ ro.vendor.lirc.dev    u:object_r:vendor_ir_prop:s0
 # Thermal
 vendor.sys.thermal.data.path             u:object_r:vendor_thermal_prop:s0
 
+# DisplayFeature
+vendor.displayfeature.                   u:object_r:vendor_displayfeature_prop:s0
+ro.vendor.display.                       u:object_r:vendor_displayfeature_prop:s0
+persist.vendor.df.                       u:object_r:vendor_displayfeature_prop:s0
+ro.vendor.df.                            u:object_r:vendor_displayfeature_prop:s0
+ro.vendor.eyecare.                       u:object_r:vendor_displayfeature_prop:s0
+ro.vendor.hist.                          u:object_r:vendor_displayfeature_prop:s0
+ro.vendor.whitepoint_calibration_enable  u:object_r:vendor_displayfeature_prop:s0
+ro.vendor.aod.brightness.cust            u:object_r:vendor_displayfeature_prop:s0
+ro.vendor.aod_layer.check                u:object_r:vendor_displayfeature_prop:s0
+vendor.hbm.enable                        u:object_r:vendor_displayfeature_prop:s0
+init.svc.vendor.displayfeatureaidl-hal   u:object_r:vendor_displayfeature_prop:s0
+
 # Touchfeature
 vendor.touchfeature.                     u:object_r:vendor_touchfeature_prop:s0
 ro.vendor.touchfeature.type              u:object_r:vendor_touchfeature_prop:s0
