@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Halcyon Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Charging Limiter -->
+    <bool name="config_support_charging_limiter">true</bool>
+    <string name="config_charging_limit_node" translatable="false">/sys/class/power_supply/battery/input_suspend</string>
+    <string name="config_charging_limit_suspend_value" translatable="false">1</string>
+    <string name="config_charging_limit_resume_value" translatable="false">0</string>
+
+    <!-- High Brightness Mode (HBM) -->
+    <bool name="config_support_hbm">true</bool>
+    <string name="config_hbm_node" translatable="false">/sys/devices/virtual/mi_display/disp_feature/disp-DSI-0/disp_param</string>
+    <string name="config_hbm_enable_value" translatable="false">1 1</string>
+    <string name="config_hbm_disable_value" translatable="false">1 0</string>
+
+    <!-- Touch Sampling Rate -->
+    <bool name="config_support_touch_sampling">true</bool>
+    <string name="config_touch_sampling_backend" translatable="false">hal</string>
+
+    <!-- Clear Speaker -->
+    <bool name="config_support_clear_speaker">true</bool>
+
+    <!-- Thermal Profiles -->
+    <bool name="config_support_thermal">true</bool>
+    <bool name="config_support_thermal_tile">true</bool>
+    <string name="config_thermal_sconfig_node" translatable="false">/sys/class/thermal/thermal_message/sconfig</string>
+
+    <!-- Doze / Ambient Display -->
+    <bool name="config_support_doze">true</bool>
+    <bool name="config_doze_has_aod_sensor">true</bool>
+    <bool name="config_doze_has_tilt_sensor">true</bool>
+    <bool name="config_doze_has_proximity_sensor">false</bool>
+    <string name="config_doze_aod_sensor_type" translatable="false">xiaomi.sensor.aod</string>
+</resources>
