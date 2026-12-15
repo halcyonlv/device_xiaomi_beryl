@@ -393,6 +393,16 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.consumerir.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.consumerir.xml
 
+# Platform
+TARGET_BOARD_PLATFORM := mt6855
+
+# RIL
+ENABLE_VENDOR_RIL_SERVICE := true
+
+# Shipping API Level
+BOARD_SHIPPING_API_LEVEL := 202504
+PRODUCT_SHIPPING_API_LEVEL := 36
+
 # Overlays
 PRODUCT_PACKAGES += \
     FrameworksResOverlayBeryl \
@@ -435,9 +445,6 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/google/interfaces \
     hardware/google/pixel/pixelstats \
     hardware/google/pixel/power-libperfmgr
-
-# Shipping API Level
-PRODUCT_SHIPPING_API_LEVEL := 36
 
 # Sku properties
 PRODUCT_COPY_FILES += \
