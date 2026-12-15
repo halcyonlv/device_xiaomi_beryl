@@ -404,13 +404,13 @@ BOARD_SHIPPING_API_LEVEL := 202504
 PRODUCT_SHIPPING_API_LEVEL := 36
 
 # Overlays
+$(call inherit-product, hardware/mediatek/overlay/mssi.mk)
+
 PRODUCT_PACKAGES += \
     FrameworksResOverlayBeryl \
     SettingsResOverlayBeryl \
     SystemUIOverlayBeryl \
-    TelephonyOverlayBeryl \
     TetheringResOverlayBeryl \
-    WifiResOverlayBeryl \
     NfcOverlayBeryl \
     DeviceAsWebcamOverlayBeryl \
     DolbyOverlayBeryl
