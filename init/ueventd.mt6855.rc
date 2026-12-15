@@ -214,3 +214,6 @@ subsystem mi_display
 
 # xiaomi display feature
 /dev/mi_display/*         0666   root       graphics
+
+# SmartPA
+/dev/sipa_tool            0660   audioserver audio
